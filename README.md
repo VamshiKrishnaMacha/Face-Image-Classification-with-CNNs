@@ -6,6 +6,33 @@
 </p>
 <p align="center"><a href="#project-navigation"><img alt="Explore" src="https://img.shields.io/badge/EXPLORE-PROJECT-0f766e?style=for-the-badge"></a> <a href="#project-documentation"><img alt="Documentation" src="https://img.shields.io/badge/READ-DOCUMENTATION-2563eb?style=for-the-badge"></a> <a href="https://github.com/VamshiKrishnaMacha/Face-Image-Classification-with-CNNs/issues"><img alt="Issues" src="https://img.shields.io/badge/OPEN-ISSUES-334155?style=for-the-badge"></a></p>
 
+## Technical case study
+
+<p align="center"><img src="docs/technical-experiment-map.svg" width="100%" alt="Convolutional Neural Network Experiments: technical experiment map"></p>
+
+A historical educational notebook exploring convolutional feature extraction, model training and evaluation with dataset-provided labels. It uses separate models, not a multi-task neural network. The documentation does not endorse inferring personal demographic attributes from face images.
+
+[Implementation evidence](#implementation-evidence) · [Validation roadmap](#validation-roadmap) · [Browse notebooks](#project-navigation)
+
+### Implementation evidence
+
+| Competency | Notebook evidence |
+|---|---|
+| **Input preprocessing** | CSV pixel strings reshaped to 48×48 images, with rescaling inside the model. |
+| **CNN architecture** | Three Conv2D blocks with 16, 32 and 64 filters, ReLU, max pooling, flatten and dense 128. |
+| **Optimization** | Adam, binary or sparse categorical cross-entropy depending on task; ReduceLROnPlateau. |
+| **Evaluation** | 70/30 train/test split, validation_split=0.2, accuracy and loss curves. |
+
+### Validation roadmap
+
+Demographic categories in face datasets are imperfect annotations, not reliable indicators of personal identity. Do not use this experiment for hiring, surveillance, identification or consequential decisions. Reproducibility needs explicit seeds, current TensorFlow compatibility, dataset authorization and independent bias/privacy review. No new accuracy or fairness claims are made.
+
+### Technical competencies and keywords
+
+Deep Learning, Convolutional Neural Networks, Computer Vision, TensorFlow, Keras, Conv2D, Feature Extraction, Image Tensor Preprocessing, ReLU, MaxPooling, Adam, Cross-Entropy Loss, Learning Rate Scheduling, Training Validation, Model Evaluation, Responsible AI, Dataset Bias.
+
+---
+
 ## Project navigation
 
 CNN experiments · Image preprocessing · Evaluation.
