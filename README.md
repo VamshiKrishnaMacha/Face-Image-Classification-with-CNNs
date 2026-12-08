@@ -1,3 +1,36 @@
+<p align="center"><img src="docs/portfolio-banner.svg" alt="Face Image Classification — project workflow" width="100%"></p>
+<p align="center">
+  <img alt="Python" src="https://img.shields.io/badge/Python-0f3452?style=for-the-badge">
+  <img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-0f3452?style=for-the-badge">
+  <img alt="Keras" src="https://img.shields.io/badge/Keras-0f3452?style=for-the-badge">
+</p>
+<p align="center"><a href="#project-navigation"><img alt="Explore" src="https://img.shields.io/badge/EXPLORE-PROJECT-0f766e?style=for-the-badge"></a> <a href="#project-documentation"><img alt="Documentation" src="https://img.shields.io/badge/READ-DOCUMENTATION-2563eb?style=for-the-badge"></a> <a href="https://github.com/VamshiKrishnaMacha/Face-Image-Classification-with-CNNs/issues"><img alt="Issues" src="https://img.shields.io/badge/OPEN-ISSUES-334155?style=for-the-badge"></a></p>
+
+## Project navigation
+
+CNN experiments · Image preprocessing · Evaluation.
+
+Research context: This historical notebook uses dataset-provided demographic labels. Such labels are imperfect proxies, can encode bias, and should not be treated as reliable personal attributes or used for consequential decisions. This repository is an educational experiment, not an identity-verification system. The redesign adds documentation only.
+
+[face-image-classification-with-cnns](face-image-classification-with-cnns.ipynb) · [LICENSE](LICENSE)
+
+```mermaid
+flowchart LR
+ A["Image dataset"] --> B["CNN training"] --> C["Held-out evaluation"]
+```
+
+<details open><summary><b>Repository map — selected files</b></summary>
+
+```text
+├── face-image-classification-with-cnns.ipynb
+└── LICENSE
+```
+</details>
+
+**Keywords:** Python · TensorFlow · Keras · Image dataset · CNN training · Held-out evaluation
+
+## Project documentation
+
 # Face Image Classification with CNNs
 
 This repository contains a project focused on classifying face images using Convolutional Neural Networks (CNNs). The project demonstrates a complete workflow from data preprocessing to model training, evaluation, and making predictions on new data. The aim is to accurately classify face images based on gender, ethnicity, and age categories using TensorFlow and Keras.
@@ -32,7 +65,7 @@ The project leverages a publicly available dataset that includes face images alo
 
 ## Getting Started
 
-To get started with this project, clone the repository and install the required Python packages. Ensure you have TensorFlow installed in your environment. Follow the Jupyter notebook `face_image_classification.ipynb` for a step-by-step guide through the project.
+To get started with this project, clone the repository and install the required Python packages. Ensure you have TensorFlow installed in your environment. Follow the Jupyter notebook `face-image-classification-with-cnns.ipynb` for a step-by-step guide through the project.
 
 ## Dataset
 
@@ -43,3 +76,4 @@ The dataset used in this project is the [Age, Gender, and Ethnicity (Face Data) 
 This project showcases the power of CNNs in classifying face images based on distinct attributes. It provides a foundation for further exploration and development of facial recognition systems, emphasizing the importance of preprocessing, model architecture design, and evaluation metrics in deep learning projects.
 
 For questions, suggestions, or contributions, please feel free to open an issue or pull request in this repository.
+
