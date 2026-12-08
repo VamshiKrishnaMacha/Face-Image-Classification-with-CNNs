@@ -6,6 +6,33 @@
 </p>
 <p align="center"><a href="#project-navigation"><img alt="Explore" src="https://img.shields.io/badge/EXPLORE-PROJECT-0f766e?style=for-the-badge"></a> <a href="#project-documentation"><img alt="Documentation" src="https://img.shields.io/badge/READ-DOCUMENTATION-2563eb?style=for-the-badge"></a> <a href="https://github.com/VamshiKrishnaMacha/Face-Image-Classification-with-CNNs/issues"><img alt="Issues" src="https://img.shields.io/badge/OPEN-ISSUES-334155?style=for-the-badge"></a></p>
 
+## From problem to solution
+
+<p align="center"><img src="assets/cinematic-storyboard.svg" width="100%" alt="How convolution learns visual features. — conceptual three-stage walkthrough"></p>
+
+### The problem
+
+Raw pixel values do not directly express local visual patterns. Convolutional layers learn spatial features through filters and pooling operations.
+
+### The solution
+
+The historical notebook reshapes grayscale pixels, normalizes the input, and builds three convolution/pooling blocks followed by a dense layer. Separate educational label models use Adam optimization and task-dependent cross-entropy losses.
+
+### Understand the implementation
+
+| Component | Technical explanation |
+|---|---|
+| **Representation** | 48 × 48 grayscale arrays; Rescaling inside the model. |
+| **Architecture** | Conv2D 16/32/64, ReLU, max pooling, flatten and Dense(128). |
+| **Optimization** | Adam, batch size 64 and ReduceLROnPlateau. |
+| **Responsible use** | Historical demographic labels are imperfect. Do not use face-based label prediction for hiring, surveillance or consequential decisions. |
+
+<p align="center"><a href="face-image-classification-with-cnns.ipynb"><img alt="Notebook" src="https://img.shields.io/badge/Notebook-0f766e?style=for-the-badge"></a> <a href="#technical-case-study"><img alt="Engineering notes" src="https://img.shields.io/badge/Engineering%20notes-315ca8?style=for-the-badge"></a></p>
+
+*Abstract feature maps are illustrative, no actual face or inferred personal attribute is shown.*
+
+---
+
 ## Technical case study
 
 <p align="center"><img src="docs/technical-experiment-map.svg" width="100%" alt="Convolutional Neural Network Experiments: technical experiment map"></p>
